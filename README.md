@@ -1,3 +1,5 @@
+<img width="1920" height="1080" alt="react-movie-project" src="https://github.com/user-attachments/assets/996fdf80-75ba-428f-8b1f-c67c05b6ad6c" />
+
 # 🎬 React Movie App
 
 Una aplicación web construida con **React** que permite a los usuarios explorar una lista de películas y marcarlas como favoritas. Usa React Context para manejar el estado global y estilos personalizados con CSS.
